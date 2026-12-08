@@ -1,1 +1,70 @@
-<h1>Staj ve İş İlanı Panosu</h1>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staj ve İş İlanı Panosu</title>
+</head>
+<body>
+  <header>
+    <h1>Staj ve İş İlanı Panosu</h1>
+    <p>Bilişim ve Teknoloji Alanında Güncel Staj ve İş Fırsatları</p>
+  </header>
+
+  <main>
+    <section id="ilanlar-bolumu">
+      <h2>Açık İlanlar</h2>
+      <div id="ilan-listesi"></div>
+    </section>
+
+    <section id="basvuru-bolumu">
+      <h2>İlan Başvuru Formu</h2>
+      <form id="basvuru">
+        <div>
+          <label for="ad">Ad Soyad:</label>
+          <input type="text" id="ad" name="ad" required>
+        </div>
+
+        <div>
+          <label for="eposta">E-posta:</label>
+          <input type="email" id="eposta" name="eposta" required>
+        </div>
+
+        <div>
+          <label for="telefon">Cep Telefonu:</label>
+          <input type="tel" id="telefon" name="telefon" pattern="05[0-9]{9}" placeholder="05XXXXXXXXX" required>
+        </div>
+
+        <div>
+          <label for="url">GitHub veya CV Bağlantısı:</label>
+          <input type="url" id="url" name="url" placeholder="https://github.com" required>
+        </div>
+
+        <div>
+          <label for="basvuru-alan">Başvurulan Alan:</label>
+          <select id="basvuru-alan" name="basvuru-alan" required>
+            <option value="">Alan Seçiniz</option>
+            <option value="Yazılım Geliştirme">Yazılım Geliştirme</option>
+            <option value="Veri Bilimi">Veri Bilimi</option>
+            <option value="Siber Güvenlik">Siber Güvenlik</option>
+            <option value="Ağ ve Sistem">Ağ ve Sistem</option>
+          </select>
+        </div>
+
+        <div>
+          <label>
+            <input type="checkbox" id="onay" required> Bilgilerimin doğruluğunu onaylıyorum.
+          </label>
+        </div>
+
+        <button type="submit">Başvuruyu Gönder</button>
+      </form>
+      <p id="basvuru-sonuc" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Staj ve İş İlanı Panosu</p>
+  </footer>
+</body>
+</html>
