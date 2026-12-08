@@ -19,7 +19,7 @@ function listeyiKaydet() {
 
 async function ilanlariYukle() {
   try {
-    tumIlanlar = await ilanVerisiniGetir("ilanlar.json");
+    tumIlanlar = await ilanVerisiniGetir();
     sayaciGuncelle();
     filtreleVeGoster();
   } catch (hata) {
