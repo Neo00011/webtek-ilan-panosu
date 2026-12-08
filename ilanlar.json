@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "baslik": "Ön Yüz (Frontend) Stajyeri",
+    "kurum": "Anadolu Yazılım A.Ş.",
+    "alan": "Yazılım Geliştirme",
+    "tur": "Staj",
+    "konum": "İstanbul / Hibrit",
+    "sonTarih": "2026-12-30"
+  },
+  {
+    "id": 2,
+    "baslik": "Veri Analitiği Stajyeri",
+    "kurum": "Kuzey Veri Teknolojileri",
+    "alan": "Veri Bilimi",
+    "tur": "Staj",
+    "konum": "Ankara / Uzaktan",
+    "sonTarih": "2027-01-10"
+  },
+  {
+    "id": 3,
+    "baslik": "Siber Güvenlik Analist Adayı",
+    "kurum": "Kalkan Bilişim Güvenliği",
+    "alan": "Siber Güvenlik",
+    "tur": "Kısmi Zamanlı",
+    "konum": "İstanbul",
+    "sonTarih": "2026-12-28"
+  },
+  {
+    "id": 4,
+    "baslik": "Arka Yüz (Backend) Geliştirici",
+    "kurum": "Marmara Bulut Sistemleri",
+    "alan": "Yazılım Geliştirme",
+    "tur": "Tam Zamanlı",
+    "konum": "Kocaeli / Hibrit",
+    "sonTarih": "2027-01-15"
+  },
+  {
+    "id": 5,
+    "baslik": "Ağ Altyapı ve Sistem Destek Uzmanı",
+    "kurum": "Ege İletişim A.Ş.",
+    "alan": "Ağ ve Sistem",
+    "tur": "Tam Zamanlı",
+    "konum": "İzmir",
+    "sonTarih": "2027-01-05"
+  },
+  {
+    "id": 6,
+    "baslik": "Makine Öğrenmesi Araştırma Stajyeri",
+    "kurum": "Derin Öğrenme Laboratuvarı",
+    "alan": "Veri Bilimi",
+    "tur": "Staj",
+    "konum": "Uzaktan",
+    "sonTarih": "2027-01-20"
+  },
+  {
+    "id": 7,
+    "baslik": "Sızma Testi (Pentest) Stajyeri",
+    "kurum": "Siber Kule Savunma",
+    "alan": "Siber Güvenlik",
+    "tur": "Staj",
+    "konum": "Ankara / Hibrit",
+    "sonTarih": "2027-01-12"
+  },
+  {
+    "id": 8,
+    "baslik": "Bulut ve DevOps Mühendis Adayı",
+    "kurum": "Bulut Köprü Teknolojileri",
+    "alan": "Ağ ve Sistem",
+    "tur": "Kısmi Zamanlı",
+    "konum": "İstanbul / Uzaktan",
+    "sonTarih": "2027-01-18"
+  },
+  {
+    "id": 9,
+    "baslik": "SOC Tehdit Avcılığı Stajyeri",
+    "kurum": "Gebze Siber Savunma Merkezi",
+    "alan": "Siber Güvenlik",
+    "tur": "Staj",
+    "konum": "Kocaeli / Hibrit",
+    "sonTarih": "2027-01-25"
+  },
+  {
+    "id": 10,
+    "baslik": "Full-Stack Web Geliştirme Stajyeri",
+    "kurum": "Bilişim Vadisi Yazılım Atölyesi",
+    "alan": "Yazılım Geliştirme",
+    "tur": "Staj",
+    "konum": "Kocaeli",
+    "sonTarih": "2027-01-28"
+  }
+]
