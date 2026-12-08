@@ -1,3 +1,5 @@
+import { ilanVerisiniGetir } from "./veri.js";
+
 const listeAlani = document.getElementById("ilan-listesi");
 const alanSecimi = document.getElementById("alan");
 const aramaKutusu = document.getElementById("arama");
@@ -17,11 +19,7 @@ function listeyiKaydet() {
 
 async function ilanlariYukle() {
   try {
-    const yanit = await fetch("ilanlar.json");
-    if (!yanit.ok) {
-      throw new Error("İlan verisi alınamadı: " + yanit.status);
-    }
-    tumIlanlar = await yanit.json();
+    tumIlanlar = await ilanVerisiniGetir("ilanlar.json");
     sayaciGuncelle();
     filtreleVeGoster();
   } catch (hata) {
