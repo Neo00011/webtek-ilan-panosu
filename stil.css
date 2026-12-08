@@ -175,3 +175,12 @@ footer {
   flex: 1;
   min-width: 220px;
 }
+
+/* Listeye Eklendi Durumu */
+.basvur.eklendi {
+  background-color: #15803d;
+}
+
+.basvur.eklendi:hover {
+  background-color: #166534;
+}
