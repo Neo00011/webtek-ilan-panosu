@@ -15,6 +15,16 @@
   <main>
     <section id="ilanlar-bolumu">
       <h2>Açık İlanlar</h2>
+      <div class="filtre-cubugu">
+        <select id="alan" aria-label="Alana göre filtrele">
+          <option value="Tümü">Tüm Alanlar</option>
+          <option value="Yazılım Geliştirme">Yazılım Geliştirme</option>
+          <option value="Veri Bilimi">Veri Bilimi</option>
+          <option value="Siber Güvenlik">Siber Güvenlik</option>
+          <option value="Ağ ve Sistem">Ağ ve Sistem</option>
+        </select>
+        <input type="search" id="arama" placeholder="İlan başlığı veya kurum ara...">
+      </div>
       <div id="ilan-listesi"></div>
     </section>
 

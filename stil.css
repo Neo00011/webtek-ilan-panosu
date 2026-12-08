@@ -153,3 +153,25 @@ footer {
   color: #e5e7eb;
   font-size: 0.9rem;
 }
+
+/* Filtre Çubuğu */
+.filtre-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.filtre-cubugu select,
+.filtre-cubugu input {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+}
+
+.filtre-cubugu input {
+  flex: 1;
+  min-width: 220px;
+}

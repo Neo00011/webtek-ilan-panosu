@@ -1,4 +1,8 @@
 const listeAlani = document.getElementById("ilan-listesi");
+const alanSecimi = document.getElementById("alan");
+const aramaKutusu = document.getElementById("arama");
+
+let tumIlanlar = [];
 
 async function ilanlariYukle() {
   try {
@@ -6,15 +10,35 @@ async function ilanlariYukle() {
     if (!yanit.ok) {
       throw new Error("İlan verisi alınamadı: " + yanit.status);
     }
-    const ilanlar = await yanit.json();
-    ilanlariGoster(ilanlar);
+    tumIlanlar = await yanit.json();
+    filtreleVeGoster();
   } catch (hata) {
     listeAlani.innerHTML = `<p>İlanlar yüklenirken hata oluştu: ${hata.message}</p>`;
   }
 }
 
+function filtreleVeGoster() {
+  const seciliAlan = alanSecimi.value;
+  const arananKelime = aramaKutusu.value.trim().toLowerCase();
+
+  const suzulenler = tumIlanlar.filter((ilan) => {
+    const alanUygun = seciliAlan === "Tümü" || ilan.alan === seciliAlan;
+    const kelimeUygun =
+      ilan.baslik.toLowerCase().includes(arananKelime) ||
+      ilan.kurum.toLowerCase().includes(arananKelime);
+    return alanUygun && kelimeUygun;
+  });
+
+  ilanlariGoster(suzulenler);
+}
+
 function ilanlariGoster(ilanlar) {
   listeAlani.innerHTML = "";
+
+  if (ilanlar.length === 0) {
+    listeAlani.innerHTML = "<p>Aramanıza uygun ilan bulunamadı.</p>";
+    return;
+  }
 
   ilanlar.forEach((ilan) => {
     const kart = document.createElement("article");
@@ -33,5 +57,8 @@ function ilanlariGoster(ilanlar) {
     listeAlani.appendChild(kart);
   });
 }
+
+alanSecimi.addEventListener("change", filtreleVeGoster);
+aramaKutusu.addEventListener("input", filtreleVeGoster);
 
 ilanlariYukle();
