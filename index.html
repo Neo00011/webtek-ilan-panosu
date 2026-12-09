@@ -10,24 +10,30 @@
   <header>
     <h1>Staj ve İş İlanı Panosu</h1>
     <p>Bilişim ve Teknoloji Alanında Güncel Staj ve İş Fırsatları</p>
+    <nav aria-label="Ana gezinme">
+      <a href="#ilanlar-bolumu">İlanlar</a>
+      <a href="#basvuru-bolumu">Başvuru</a>
+    </nav>
   </header>
 
   <main>
     <section id="ilanlar-bolumu">
-      <h2>Açık İlanlar (<span id="liste-sayisi">0</span> ilan seçildi)</h2>
+      <h2>Açık İlanlar</h2>
+      <p id="liste-sayisi" aria-live="polite">Başvuracaklarım: 0</p>
 
       <div class="filtre-cubugu">
         <select id="alan" aria-label="Alana göre filtrele">
-          <option value="Tümü">Tüm Alanlar</option>
-          <option value="Yazılım Geliştirme">Yazılım Geliştirme</option>
-          <option value="Veri Bilimi">Veri Bilimi</option>
-          <option value="Siber Güvenlik">Siber Güvenlik</option>
-          <option value="Ağ ve Sistem">Ağ ve Sistem</option>
+          <option value="">Tüm alanlar</option>
+          <option value="on-yuz">Ön Yüz</option>
+          <option value="arka-uc">Arka Uç</option>
+          <option value="veri">Veri</option>
+          <option value="sistem">Sistem</option>
         </select>
-        <input type="search" id="arama" placeholder="İlan başlığı veya kurum ara...">
+        <input type="search" id="arama" placeholder="Pozisyon veya firma ara...">
       </div>
 
-      <div id="ilan-listesi"></div>
+      <p id="durum" data-durum="yukleniyor" aria-live="polite"></p>
+      <div id="ilanlar"></div>
     </section>
 
     <section id="basvuru-bolumu">
@@ -57,27 +63,27 @@
           <label for="basvuru-alan">Başvurulan Alan:</label>
           <select id="basvuru-alan" name="basvuru-alan" required>
             <option value="">Alan Seçiniz</option>
-            <option value="Yazılım Geliştirme">Yazılım Geliştirme</option>
-            <option value="Veri Bilimi">Veri Bilimi</option>
-            <option value="Siber Güvenlik">Siber Güvenlik</option>
-            <option value="Ağ ve Sistem">Ağ ve Sistem</option>
+            <option value="on-yuz">Ön Yüz</option>
+            <option value="arka-uc">Arka Uç</option>
+            <option value="veri">Veri</option>
+            <option value="sistem">Sistem</option>
           </select>
         </div>
 
         <div>
           <label>
-            <input type="checkbox" id="onay" required> Bilgilerimin doğruluğunu onaylıyorum.
+            <input type="checkbox" id="onay" required> Bilgilerimin bu başvuru için kullanılmasını kabul ediyorum.
           </label>
         </div>
 
         <button type="submit">Başvuruyu Gönder</button>
       </form>
-      <p id="basvuru-sonuc" aria-live="polite"></p>
+      <p id="basvuru-ileti" aria-live="polite"></p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Staj ve İş İlanı Panosu</p>
+    <p>&copy; 2026 Yakup Temel — Staj ve İş İlanı Panosu</p>
   </footer>
 
   <script src="form.js"></script>

@@ -27,10 +27,6 @@ header {
   padding: 2rem 1rem;
 }
 
-header h1 {
-  margin-bottom: 0.4rem;
-}
-
 main {
   max-width: 1200px;
   margin: 0 auto;
@@ -48,15 +44,14 @@ h2 {
   margin-bottom: 1.2rem;
 }
 
-/* Duyarlı Izgara (Mobil: 1 sütun, Geniş Ekran: en az 2-3 sütun) */
-#ilan-listesi {
+#ilanlar {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.2rem;
 }
 
 @media (min-width: 768px) {
-  #ilan-listesi {
+  #ilanlar {
     grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   }
 }
@@ -105,7 +100,14 @@ button:hover, .basvur:hover {
   background-color: var(--koyu-renk);
 }
 
-/* Başvuru Formu */
+.basvur.eklendi {
+  background-color: #15803d;
+}
+
+.basvur.eklendi:hover {
+  background-color: #166534;
+}
+
 #basvuru {
   background-color: #ffffff;
   border: 1px solid var(--kenarlik);
@@ -135,26 +137,13 @@ button:hover, .basvur:hover {
   font-size: 1rem;
 }
 
-#basvuru input:focus, #basvuru select:focus {
-  outline: 2px solid var(--ana-renk);
-  border-color: transparent;
-}
-
-#basvuru-sonuc {
-  margin-top: 0.8rem;
+#basvuru-ileti, #durum {
+  margin-top: 0.6rem;
+  margin-bottom: 0.6rem;
   font-weight: 700;
   color: var(--koyu-renk);
 }
 
-footer {
-  text-align: center;
-  padding: 1.5rem;
-  background-color: #1f2937;
-  color: #e5e7eb;
-  font-size: 0.9rem;
-}
-
-/* Filtre Çubuğu */
 .filtre-cubugu {
   display: flex;
   flex-wrap: wrap;
@@ -176,11 +165,29 @@ footer {
   min-width: 220px;
 }
 
-/* Listeye Eklendi Durumu */
-.basvur.eklendi {
-  background-color: #15803d;
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #1f2937;
+  color: #e5e7eb;
+  font-size: 0.9rem;
 }
 
-.basvur.eklendi:hover {
-  background-color: #166534;
+header nav {
+  margin-top: 0.8rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 0.2rem;
+}
+
+header nav a:hover {
+  border-bottom-color: #ffffff;
 }
